@@ -1,0 +1,6 @@
+{
+  "panobinostat": {"GPNMB": 1.82, "MITF": 1.14, "TYR": 0.93},
+  "vorinostat": {"GPNMB": 1.31, "MITF": 0.72},
+  "imatinib": {"GPNMB": -0.44, "MITF": -0.21},
+  "metformin": {"GPNMB": 0.08}
+}

@@ -1,0 +1,5 @@
+rank,id,name,kind,score,stability,effect,smiles,concentration_uM,phase
+1,panobinostat,Panobinostat,drug,0.2959,1.00,0.2959,Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1,0.5,fine
+2,imatinib,Imatinib,drug,-0.0340,0.00,-0.0340,Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(n1)c1cccnc1,1,fine
+3,metformin,Metformin,drug,-0.0385,0.00,-0.0385,CN(C)C(=N)NC(=N)N,10,fine
+4,vorinostat,Vorinostat,drug,-0.0385,0.00,-0.0385,CC(=O)NCc1ccc(C(=O)Nc2ccccc2)cc1,1,fine
