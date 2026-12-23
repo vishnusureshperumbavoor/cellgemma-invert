@@ -5,3 +5,6 @@ build/
 dist/
 runs/
 .venv/
+.env
+.env.*
+!.env.example
